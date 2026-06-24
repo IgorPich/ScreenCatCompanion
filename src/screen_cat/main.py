@@ -1,10 +1,20 @@
-"""Application entry point placeholder."""
+"""Application entry point for Screen Cat Companion."""
+
+import sys
+
+from PySide6.QtWidgets import QApplication
+
+from screen_cat.pet_window import PetWindow
 
 
 def main() -> int:
-    """Return successfully until the first visible MVP is implemented."""
+    app = QApplication(sys.argv)
+    app.setApplicationName("Screen Cat Companion")
 
-    return 0
+    pet = PetWindow()
+    pet.show()
+
+    return app.exec()
 
 
 if __name__ == "__main__":

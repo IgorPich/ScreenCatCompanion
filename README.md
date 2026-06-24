@@ -2,7 +2,7 @@
 
 Screen Cat Companion is a small animated desktop companion for Windows. It is a decorative virtual pet that appears above normal application windows and lives on the user's screen while they work.
 
-Milestone 0 creates the project structure and basic package placeholders. The first visible MVP will use Python and PySide6 to create a transparent, frameless, always-on-top window with a placeholder cat drawing.
+This first MVP uses Python and PySide6 to create a transparent, frameless, always-on-top window with a placeholder cat drawing. It is intentionally small and local-only.
 
 ## Install
 
@@ -32,9 +32,12 @@ python -m screen_cat.main
 
 ## Current MVP Scope
 
-- Clean Python project structure.
-- PySide6 dependency declaration.
-- Placeholder package modules for the pet window, behavior, personality, and cursor tracking.
+- Transparent frameless pet overlay window.
+- Always-on-top behavior.
+- Small placeholder cat drawn with `QPainter`.
+- Dragging with the left mouse button.
+- Close with `Esc` or the right-click menu.
+- Minimal idle breathing animation.
 
 ## Intentionally Not Included Yet
 
@@ -43,8 +46,6 @@ python -m screen_cat.main
 - Browser extensions.
 - Complex automation.
 - Cursor chasing or rich personality behaviors.
-- Transparent overlay implementation.
-- Dragging and close menu behavior.
 - Final sprite artwork.
 
 ## Next Milestone
